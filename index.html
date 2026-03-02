@@ -144,7 +144,7 @@
         .logo {
             font-weight: 800;
             font-size: 22px;
-            color: var(--green);
+            color: #1B2D1B;
             display: flex;
             align-items: center;
             gap: 6px;
@@ -399,11 +399,15 @@
             width: 48px;
             height: 48px;
             border-radius: 50%;
-            background: var(--yellow);
+            background: white;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 24px;
+            font-size: 22px;
+            font-weight: 800;
+            color: #1B8A2A;
+            font-family: system-ui, -apple-system, sans-serif;
+            flex-shrink: 0;
         }
         
         .whatsapp-info h3 {
@@ -442,6 +446,24 @@
             color: var(--dark-text);
         }
         
+        .sender-label {
+            font-size: 11px;
+            font-weight: 700;
+            color: #1B8A2A;
+            margin-bottom: 2px;
+            padding-left: 2px;
+            align-self: flex-start;
+        }
+
+        .mini-sender-label {
+            font-size: 10px;
+            font-weight: 700;
+            color: #1B8A2A;
+            margin-bottom: 1px;
+            padding-left: 2px;
+            align-self: flex-start;
+        }
+
         .message-obra {
             background: white;
             align-self: flex-start;
@@ -1391,7 +1413,8 @@
         }
         .mini-mockup-avatar {
             width: 28px; height: 28px; border-radius: 50%;
-            background: var(--yellow); display: flex; align-items: center; justify-content: center; font-size: 14px;
+            background: white; display: flex; align-items: center; justify-content: center;
+            font-size: 13px; font-weight: 800; color: #1B8A2A; font-family: system-ui, -apple-system, sans-serif; flex-shrink: 0;
         }
         .mini-chat { padding: 12px; display: flex; flex-direction: column; gap: 8px; }
         .mini-msg {
@@ -1611,7 +1634,7 @@
                     <div class="hero-mockup">
                         <div class="whatsapp-mockup">
                             <div class="whatsapp-header">
-                                <div class="whatsapp-avatar">🏗️</div>
+                                <div class="whatsapp-avatar">O</div>
                                 <div class="whatsapp-info">
                                     <h3>Obra</h3>
                                     <div class="whatsapp-status" data-i18n="status-online">online</div>
@@ -1621,6 +1644,7 @@
                                 <div class="message message-user">
                                     <div data-i18n="hero-msg-1">Need a quote for a 1,200 sq ft reroof, 30-year shingle</div>
                                 </div>
+                                <div class="sender-label">Obra</div>
                                 <div class="message message-obra">
                                     <div data-i18n="hero-msg-2">Got it. Here's your estimate:
 Materials .......... $4,140
@@ -1634,6 +1658,7 @@ Want me to send this to your customer?</div>
                                 <div class="message message-user">
                                     <div data-i18n="hero-msg-3">Yeah send it to 512-555-0199</div>
                                 </div>
+                                <div class="sender-label">Obra</div>
                                 <div class="message message-obra">
                                     <div data-i18n="hero-msg-4">✅ Sent! I'll follow up in 48hrs.</div>
                                 </div>
@@ -1711,7 +1736,7 @@ Want me to send this to your customer?</div>
                     <div class="demo-card-1">
                         <div class="whatsapp-mockup">
                             <div class="whatsapp-header">
-                                <div class="whatsapp-avatar">🏗️</div>
+                                <div class="whatsapp-avatar">O</div>
                                 <div class="whatsapp-info">
                                     <h3>Obra</h3>
                                     <div class="whatsapp-status" data-i18n="status-online">online</div>
@@ -1721,6 +1746,7 @@ Want me to send this to your customer?</div>
                                 <div class="message message-user">
                                     <div data-i18n="sol-quote-msg-1">Kitchen remodel. 250 sq ft tile, cabinets, countertops</div>
                                 </div>
+                                <div class="sender-label">Obra</div>
                                 <div class="message message-obra">
                                     <div data-i18n="sol-quote-msg-2">Got it. Quick quote:
 Tile install (250 sq ft) ... $3,000
@@ -1803,7 +1829,7 @@ Ready to send?</div>
                         <p data-i18n="smart-voice-p">Just talk. Send a voice note in English or Spanish. Obra understands and responds — perfect for when your hands are full.</p>
                         <div class="mini-mockup">
                             <div class="mini-mockup-header">
-                                <div class="mini-mockup-avatar">🏗️</div>
+                                <div class="mini-mockup-avatar">O</div>
                                 <span>Obra</span>
                             </div>
                             <div class="mini-chat">
@@ -1821,6 +1847,7 @@ Ready to send?</div>
                                     </div>
                                     <span>0:08</span>
                                 </div>
+                                <div class="mini-sender-label">Obra</div>
                                 <div class="mini-msg mini-msg-obra" data-i18n="smart-voice-demo">Got it boss 👷 — roofing quote for 1,400 sq ft. Sending now...</div>
                             </div>
                         </div>
@@ -1833,11 +1860,12 @@ Ready to send?</div>
                         <p data-i18n="smart-memory-p">Obra learns your pricing, your clients, your preferences. The more you use it, the smarter it gets. Like an assistant who never forgets.</p>
                         <div class="mini-mockup">
                             <div class="mini-mockup-header">
-                                <div class="mini-mockup-avatar">🏗️</div>
+                                <div class="mini-mockup-avatar">O</div>
                                 <span>Obra</span>
                             </div>
                             <div class="mini-chat">
                                 <div class="mini-msg mini-msg-user" data-i18n="smart-memory-user">Quote for 3 bedroom repaint</div>
+                                <div class="mini-sender-label">Obra</div>
                                 <div class="mini-msg mini-msg-obra" data-i18n="smart-memory-obra">Last time you charged $1.85/sq ft for this. Want me to use your current rate?</div>
                             </div>
                         </div>
@@ -1850,11 +1878,12 @@ Ready to send?</div>
                         <p data-i18n="smart-bilingual-p">Text in English, Spanish, or mix both. Obra adapts to you — never to the software. Your quotes can be generated in either language.</p>
                         <div class="mini-mockup">
                             <div class="mini-mockup-header">
-                                <div class="mini-mockup-avatar">🏗️</div>
+                                <div class="mini-mockup-avatar">O</div>
                                 <span>Obra</span>
                             </div>
                             <div class="mini-chat">
                                 <div class="mini-msg mini-msg-user">Necesito un quote para el baño de Mrs. Smith</div>
+                                <div class="mini-sender-label">Obra</div>
                                 <div class="mini-msg mini-msg-obra">Claro, jefe 💪 — ¿quieres la cotización en inglés para ella o en español para ti?</div>
                             </div>
                         </div>
