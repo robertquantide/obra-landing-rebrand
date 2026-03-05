@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+.env.local
+.env.credentials
+dist/
+build/
+*.log
+.DS_Store
