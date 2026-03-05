@@ -2928,6 +2928,39 @@ Ready to send?</div>
     let currentLang = localStorage.getItem('obra-lang') || 
                       (navigator.language.startsWith('es') ? 'es' : 'en');
     
+    // WhatsApp deep link texts per language
+    const waTexts = {
+        en: {
+            'nav':     'Hey Obra, I want to try it (DEMO)',
+            'hero':    'Hey Obra, I want to try it (DEMO)',
+            'pricing': 'I want to start my free trial (DEMO)',
+            'final':   "Let's do this (DEMO)",
+            'fab':     'Hey Obra (DEMO)',
+        },
+        es: {
+            'nav':     '¡Hola Obra! Quiero probarlo (DEMO)',
+            'hero':    '¡Hola Obra! Quiero probarlo (DEMO)',
+            'pricing': 'Quiero empezar mi prueba gratis (DEMO)',
+            'final':   '¡Vamos! (DEMO)',
+            'fab':     '¡Hola Obra! (DEMO)',
+        }
+    };
+
+    function updateWhatsAppLinks(lang) {
+        var texts = waTexts[lang] || waTexts['en'];
+        var base = 'https://wa.me/17372658118?text=';
+        document.querySelectorAll('a[href*="wa.me"]').forEach(function(a) {
+            // Detect which link by context
+            var key = 'fab';
+            if (a.classList.contains('nav-cta')) key = 'nav';
+            else if (a.classList.contains('cta-primary')) key = 'hero';
+            else if (a.classList.contains('pricing-cta')) key = 'pricing';
+            else if (a.classList.contains('final-cta-button')) key = 'final';
+            else if (a.id === 'whatsapp-fab') key = 'fab';
+            a.href = base + encodeURIComponent(texts[key]);
+        });
+    }
+
     // Apply translations
     function setLanguage(lang) {
         currentLang = lang;
@@ -2949,6 +2982,9 @@ Ready to send?</div>
         // Update active button
         document.querySelectorAll('.lang-btn').forEach(btn => {            btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
         });
+
+        // Update WhatsApp deep links to match current language
+        updateWhatsAppLinks(lang);
     }
     
     // Language toggle
