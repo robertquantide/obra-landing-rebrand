@@ -15,8 +15,11 @@
     .updated { color: #888; font-size: 0.9rem; margin-bottom: 2rem; }
     h2 { color: #1B8A2A; font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
     p { line-height: 1.7; color: #ccc; margin-bottom: 0.75rem; }
+    ul { margin: 0.5rem 0 0.75rem 1.5rem; color: #ccc; line-height: 1.7; }
+    li { margin-bottom: 0.25rem; }
     a { color: #1B8A2A; }
     .back { display: inline-block; margin-top: 2rem; color: #1B8A2A; text-decoration: none; }
+    .highlight { border-left: 3px solid #1B8A2A; padding-left: 1rem; margin: 1rem 0; background: rgba(27,138,42,0.07); border-radius: 0 6px 6px 0; }
   </style>
 </head>
 <body>
@@ -26,30 +29,108 @@
       <span class="logo-text">Obra</span>
     </a>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: February 2026</p>
+    <p class="updated">Last updated: March 5, 2026</p>
 
-    <p>Obra ("we", "us", "our") is operated by Quantide. This Privacy Policy explains how we collect, use, and protect your information when you use the Obra WhatsApp assistant service.</p>
+    <p>Obra ("we", "us", "our") is operated by Quantide. This Privacy Policy explains how we collect, use, store, and protect your information when you use the Obra WhatsApp AI back-office service for contractors.</p>
 
-    <h2>Information We Collect</h2>
-    <p>We collect your phone number, business name, and the content of messages you send to Obra via WhatsApp. We may also collect job details, expense information, quotes, and scheduling data you share with us as part of using the service.</p>
+    <h2>1. Information We Collect</h2>
+    <p>We collect the following categories of information:</p>
+    <ul>
+      <li><strong>Contact &amp; Identity:</strong> Your name, phone number, and WhatsApp account identifier.</li>
+      <li><strong>Business Data:</strong> Job details, expense records, quote and invoice information, and scheduling data you share via WhatsApp.</li>
+      <li><strong>Google Calendar Data:</strong> When you connect your Google Calendar, we access your calendar events (titles, dates, times, and descriptions) solely to provide reminders and daily briefings via WhatsApp. We do <strong>not</strong> collect your calendar data beyond what is necessary to generate these messages.</li>
+      <li><strong>Usage Data:</strong> Message logs for service improvement and support purposes.</li>
+    </ul>
 
-    <h2>How We Use Your Information</h2>
-    <p>We use your information to provide and improve the Obra service, generate business documents such as quotes and invoices, manage your calendar and reminders, and send you business-related notifications via WhatsApp.</p>
+    <h2>2. Google Calendar Integration &amp; Scope Usage</h2>
+    <div class="highlight">
+      <p>Obra uses the Google Calendar API scope <code>https://www.googleapis.com/auth/calendar.events</code> for the following specific purposes:</p>
+      <ul>
+        <li><strong>Pre-appointment reminders:</strong> We read your upcoming calendar events and send you a WhatsApp reminder 15 minutes before each appointment — so you never miss a job while working in the field.</li>
+        <li><strong>Daily morning briefings:</strong> Each morning, we fetch your day's schedule and deliver a concise WhatsApp summary so you know exactly what's ahead.</li>
+      </ul>
+      <p><strong>What we do NOT do with your calendar data:</strong></p>
+      <ul>
+        <li>We do not store calendar events permanently. Events are fetched in real-time, used to compose a WhatsApp message, and immediately discarded.</li>
+        <li>We do not share, sell, or transfer your calendar data to any third party beyond what is required to send the WhatsApp message via Twilio's infrastructure.</li>
+        <li>We do not use calendar data for advertising or profiling.</li>
+        <li>We do not create, modify, or delete your calendar events.</li>
+      </ul>
+      <p>You can revoke Obra's access to your Google Calendar at any time via your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google Account permissions page</a> or through the Obra dashboard settings.</p>
+    </div>
 
-    <h2>Data Sharing</h2>
-    <p>We do not sell your personal data. We may share data with third-party service providers necessary to operate Obra, including Google (Calendar integration), Twilio (messaging infrastructure), and Stripe (payment processing). These providers are contractually obligated to protect your data.</p>
+    <h2>3. How We Use Your Information</h2>
+    <p>We use your information to:</p>
+    <ul>
+      <li>Provide and operate the Obra WhatsApp assistant service.</li>
+      <li>Generate business documents such as quotes and invoices.</li>
+      <li>Send calendar-based reminders and daily schedule briefings via WhatsApp.</li>
+      <li>Improve the reliability and features of Obra.</li>
+      <li>Respond to support requests.</li>
+    </ul>
+    <p>We do not use your data for advertising, profiling, or any purpose not described in this policy.</p>
 
-    <h2>Data Retention</h2>
-    <p>We retain your data for as long as your account is active. You may request deletion of your data at any time by contacting us at <a href="mailto:hello@quantide.xyz">hello@quantide.xyz</a>.</p>
+    <h2>4. Data Storage &amp; Security</h2>
+    <p>Your data is stored in encrypted MongoDB databases on secure cloud infrastructure. We implement industry-standard security measures including:</p>
+    <ul>
+      <li>Encrypted data transmission (TLS/HTTPS).</li>
+      <li>Encrypted storage at rest.</li>
+      <li>Access controls limiting who can access your data.</li>
+      <li>Regular security reviews.</li>
+    </ul>
+    <p>Google Calendar event data is processed in-memory only and is never written to persistent storage.</p>
 
-    <h2>WhatsApp Messaging</h2>
-    <p>By messaging Obra, you consent to receive automated messages from our WhatsApp Business number. Message frequency varies based on your usage. You may opt out at any time by sending "STOP" to our WhatsApp number.</p>
+    <h2>5. Data Sharing &amp; Third Parties</h2>
+    <p>We do not sell your personal data. We share data only with these service providers, strictly to operate Obra:</p>
+    <ul>
+      <li><strong>Google LLC</strong> — Calendar API access (events read with your explicit consent).</li>
+      <li><strong>Twilio Inc.</strong> — WhatsApp and SMS message delivery infrastructure.</li>
+      <li><strong>Meta Platforms Inc.</strong> — WhatsApp Business API platform.</li>
+      <li><strong>Stripe Inc.</strong> — Subscription payment processing.</li>
+      <li><strong>MongoDB Inc.</strong> — Encrypted database hosting.</li>
+    </ul>
+    <p>All third-party providers are contractually obligated to protect your data and may not use it for their own purposes.</p>
 
-    <h2>Security</h2>
-    <p>We implement industry-standard security measures to protect your data, including encrypted data transmission and secure cloud storage.</p>
+    <h2>6. Data Retention &amp; Deletion</h2>
+    <p>We retain your account data for as long as your account is active. Google Calendar event data is never retained — it is processed transiently and discarded immediately after use.</p>
+    <p>You may request deletion of all your data at any time by:</p>
+    <ul>
+      <li>Emailing <a href="mailto:quantide@proton.me">quantide@proton.me</a> with subject "Data Deletion Request".</li>
+      <li>Visiting our <a href="/delete-data">data deletion page</a>.</li>
+    </ul>
+    <p>We will process deletion requests within 30 days.</p>
 
-    <h2>Contact</h2>
-    <p>For privacy-related questions, contact us at <a href="mailto:hello@quantide.xyz">hello@quantide.xyz</a> or visit <a href="https://quantide.xyz">quantide.xyz</a>.</p>
+    <h2>7. WhatsApp Messaging</h2>
+    <p>By connecting your WhatsApp number to Obra, you consent to receive automated messages including reminders, briefings, and service notifications. You may opt out at any time by sending "STOP" to our WhatsApp number or by cancelling your account.</p>
+
+    <h2>8. Your Rights (GDPR &amp; CCPA)</h2>
+    <p>Depending on your location, you may have the following rights regarding your personal data:</p>
+    <ul>
+      <li><strong>Access:</strong> Request a copy of the data we hold about you.</li>
+      <li><strong>Correction:</strong> Request correction of inaccurate data.</li>
+      <li><strong>Deletion:</strong> Request deletion of your data ("right to be forgotten").</li>
+      <li><strong>Portability:</strong> Request your data in a portable format.</li>
+      <li><strong>Objection:</strong> Object to certain types of processing.</li>
+      <li><strong>Opt-out of sale:</strong> We do not sell personal data (California residents: CCPA §1798.120).</li>
+    </ul>
+    <p>To exercise any of these rights, contact us at <a href="mailto:quantide@proton.me">quantide@proton.me</a>.</p>
+
+    <h2>9. Cookies</h2>
+    <p>Our website (obra.chat) uses minimal cookies for analytics and session management. We do not use cookies for advertising. The Obra WhatsApp service itself does not use cookies.</p>
+
+    <h2>10. Children's Privacy</h2>
+    <p>Obra is a B2B service intended for business operators aged 18 and over. We do not knowingly collect personal data from children under 13.</p>
+
+    <h2>11. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will notify active users of material changes via WhatsApp. The date at the top of this page reflects the most recent update.</p>
+
+    <h2>12. Contact Us</h2>
+    <p>For privacy-related questions, data requests, or concerns:</p>
+    <ul>
+      <li><strong>Email:</strong> <a href="mailto:quantide@proton.me">quantide@proton.me</a></li>
+      <li><strong>Website:</strong> <a href="https://obra.chat">obra.chat</a></li>
+      <li><strong>Operated by:</strong> Quantide</li>
+    </ul>
 
     <a href="/" class="back">← Back to Obra</a>
   </div>
